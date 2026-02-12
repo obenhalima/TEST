@@ -1,4 +1,4 @@
-```mermaid
+``` mermaid
 flowchart TD
   A[AUTHORISE.ROUTINE<br/>TNA.MDP.TOIL.CHQ.CONF.CI] --> B[SAVE.PARAM + init fichiers]
   B --> C{VAL.CONSULTE vide ?}
